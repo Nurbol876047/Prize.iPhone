@@ -15,7 +15,7 @@
   var toast = document.getElementById("toast");
   var prizeVisual = document.getElementById("prizeVisual");
   var prizeSlots = document.querySelectorAll("[data-prize-slot]");
-  var prizeOptions = document.querySelectorAll(".prize-option");
+  var revealPrize = document.getElementById("revealPrize");
 
   // Three different "win" scenarios so the demo doesn't feel repetitive.
   // Nothing here is sent anywhere or stored; it only drives the on-screen text.
@@ -24,6 +24,7 @@
     dyson: { name: "Dyson", emoji: "🌀", visualClass: "prize-visual--dyson" },
     iphone: { name: "iPhone 18 Pro Max", emoji: "📱", visualClass: "prize-visual--iphone" }
   };
+  var PRIZE_KEYS = Object.keys(PRIZES);
 
   function applyPrize(key) {
     var prize = PRIZES[key] || PRIZES.iphone;
@@ -32,16 +33,19 @@
     prizeVisual.textContent = prize.emoji;
   }
 
+  function applyRandomPrize() {
+    var key = PRIZE_KEYS[Math.floor(Math.random() * PRIZE_KEYS.length)];
+    applyPrize(key);
+  }
+
   function showStep(step) {
     [stepSelect, step1, step2].forEach(function (el) { el.classList.remove("active"); });
     step.classList.add("active");
   }
 
-  prizeOptions.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      applyPrize(btn.getAttribute("data-prize"));
-      showStep(step1);
-    });
+  revealPrize.addEventListener("click", function () {
+    applyRandomPrize();
+    showStep(step1);
   });
 
   toStep2.addEventListener("click", function () {
