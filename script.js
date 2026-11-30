@@ -2,6 +2,7 @@
   "use strict";
 
   var screen = document.getElementById("phoneScreen");
+  var stepSelect = document.getElementById("stepSelect");
   var step1 = document.getElementById("step1");
   var step2 = document.getElementById("step2");
   var overlay = document.getElementById("warningOverlay");
@@ -12,11 +13,36 @@
   var mobileMenu = document.getElementById("mobileMenu");
   var shareBtn = document.getElementById("shareBtn");
   var toast = document.getElementById("toast");
+  var prizeVisual = document.getElementById("prizeVisual");
+  var prizeSlots = document.querySelectorAll("[data-prize-slot]");
+  var prizeOptions = document.querySelectorAll(".prize-option");
+
+  // Three different "win" scenarios so the demo doesn't feel repetitive.
+  // Nothing here is sent anywhere or stored; it only drives the on-screen text.
+  var PRIZES = {
+    money: { name: "1 000 000 ₸", emoji: "💵", visualClass: "prize-visual--money" },
+    dyson: { name: "Dyson", emoji: "🌀", visualClass: "prize-visual--dyson" },
+    iphone: { name: "iPhone 18 Pro Max", emoji: "📱", visualClass: "prize-visual--iphone" }
+  };
+
+  function applyPrize(key) {
+    var prize = PRIZES[key] || PRIZES.iphone;
+    prizeSlots.forEach(function (el) { el.textContent = prize.name; });
+    prizeVisual.className = "prize-visual " + prize.visualClass;
+    prizeVisual.textContent = prize.emoji;
+  }
 
   function showStep(step) {
-    [step1, step2].forEach(function (el) { el.classList.remove("active"); });
+    [stepSelect, step1, step2].forEach(function (el) { el.classList.remove("active"); });
     step.classList.add("active");
   }
+
+  prizeOptions.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyPrize(btn.getAttribute("data-prize"));
+      showStep(step1);
+    });
+  });
 
   toStep2.addEventListener("click", function () {
     showStep(step2);
@@ -34,7 +60,7 @@
     overlay.classList.remove("show");
     screen.classList.remove("dimmed");
     prizeForm.reset();
-    showStep(step1);
+    showStep(stepSelect);
   });
 
   navToggle.addEventListener("click", function () {

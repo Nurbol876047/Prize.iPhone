@@ -72,26 +72,49 @@
       <div class="phone-frame">
         <div class="phone-screen" id="phoneScreen">
 
-          <div class="demo-card step-1 demo-step active" id="step1">
-            <h3>Поздравляем!<br>Вы выиграли iPhone 18 Pro Max!</h3>
-            <div class="prize-phone"></div>
+          <div class="demo-card step-select demo-step active" id="stepSelect">
+            <h3>Вам начислен приз!<br>Выберите, что хотите получить</h3>
+            <p class="time-note">⏱ Это займёт у вас всего 1 минуту</p>
+            <div class="prize-options">
+              <button type="button" class="prize-option" data-prize="money">
+                <span class="prize-emoji prize-emoji--money">💵</span>
+                <span class="prize-name">1 000 000 ₸</span>
+              </button>
+              <button type="button" class="prize-option" data-prize="dyson">
+                <span class="prize-emoji prize-emoji--dyson">🌀</span>
+                <span class="prize-name">Dyson</span>
+              </button>
+              <button type="button" class="prize-option" data-prize="iphone">
+                <span class="prize-emoji prize-emoji--iphone">📱</span>
+                <span class="prize-name">iPhone 18 Pro Max</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="demo-card step-1 demo-step" id="step1">
+            <h3>Поздравляем!<br>Вы выиграли <span class="prize-slot" data-prize-slot>iPhone 18 Pro Max</span>!</h3>
+            <div class="prize-visual" id="prizeVisual"></div>
             <button class="btn btn-primary" id="toStep2">Получить приз</button>
           </div>
 
           <div class="demo-card step-2 demo-step" id="step2">
-            <h3>Поздравляем!<br>Вы выиграли iPhone 18 Pro Max!</h3>
-            <form id="prizeForm">
+            <h3>Поздравляем!<br>Вы выиграли <span class="prize-slot" data-prize-slot>iPhone 18 Pro Max</span>!</h3>
+            <form id="prizeForm" autocomplete="off">
               <div class="field">
                 <label for="fio">ФИО</label>
-                <input type="text" id="fio" placeholder="Иванов Иван Иванович" required>
+                <input type="text" id="fio" name="fio" placeholder="Иванов Иван Иванович" autocomplete="off" required>
+              </div>
+              <div class="field">
+                <label for="age">Возраст</label>
+                <input type="number" id="age" name="age" min="1" max="120" placeholder="Например, 29" autocomplete="off" required>
               </div>
               <div class="field">
                 <label for="phone">Номер телефона</label>
-                <input type="text" id="phone" placeholder="+7 (___) ___-__-__" required>
+                <input type="text" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="off" required>
               </div>
               <div class="field">
                 <label for="card">Номер банковской карты</label>
-                <input type="text" id="card" placeholder="0000 0000 0000 0000" required>
+                <input type="text" id="card" name="card" placeholder="0000 0000 0000 0000" autocomplete="off" required>
               </div>
               <button type="submit" class="btn btn-primary">Подтвердить получение</button>
             </form>

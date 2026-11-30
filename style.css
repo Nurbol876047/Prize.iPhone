@@ -263,6 +263,78 @@ nav.main-nav a:hover { color: var(--ink); }
   background: #2b2b2b;
 }
 
+/* ---------- Prize selection screen ---------- */
+
+.prize-options {
+  display: grid;
+  gap: 12px;
+}
+
+.prize-option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  background: #fbfbfd;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color .15s ease, background .15s ease, transform .15s ease;
+}
+.prize-option:hover {
+  border-color: var(--gold);
+  background: #fdf3da;
+  transform: translateY(-1px);
+}
+
+.prize-emoji {
+  flex: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  background: linear-gradient(160deg, #d8c08a 0%, #b08d57 100%);
+}
+.prize-emoji--money { background: linear-gradient(160deg, #8fe3a0 0%, #2fae56 100%); }
+.prize-emoji--dyson { background: linear-gradient(160deg, #d9dde3 0%, #8a93a1 100%); }
+.prize-emoji--iphone { background: linear-gradient(160deg, #d8c08a 0%, #8a6a3c 100%); }
+
+/* ---------- Prize visual (congrats screen) ---------- */
+
+.prize-visual {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 54px;
+  box-shadow: 0 14px 26px -10px rgba(0,0,0,.25);
+}
+.prize-visual--money { background: linear-gradient(160deg, #8fe3a0 0%, #2fae56 100%); }
+.prize-visual--dyson { background: linear-gradient(160deg, #d9dde3 0%, #8a93a1 100%); }
+.prize-visual--iphone { background: linear-gradient(160deg, #d8c08a 0%, #8a6a3c 100%); }
+
+.time-note {
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--navy-dark);
+  background: #fdf3da;
+  border-radius: 999px;
+  padding: 8px 14px;
+  margin: 0 0 18px;
+}
+
 .demo-card .hint {
   text-align: center;
   font-size: 13px;
