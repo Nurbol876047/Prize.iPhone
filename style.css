@@ -452,6 +452,13 @@ nav.main-nav a:hover { color: var(--ink); }
   margin-bottom: 16px;
 }
 
+.warning-card .victim-line {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--red);
+  margin-bottom: 14px;
+}
+
 /* ---------- Grid sections ---------- */
 
 .grid-section { padding: 50px 0; }
