@@ -276,7 +276,6 @@ nav.main-nav a:hover { color: var(--ink); }
   font-size: 54px;
   box-shadow: 0 14px 26px -10px rgba(0,0,0,.25);
 }
-.prize-visual--money { background: linear-gradient(160deg, #8fe3a0 0%, #2fae56 100%); }
 .prize-visual--dyson { background: linear-gradient(160deg, #d9dde3 0%, #8a93a1 100%); }
 .prize-visual--iphone { background: linear-gradient(160deg, #d8c08a 0%, #8a6a3c 100%); }
 
