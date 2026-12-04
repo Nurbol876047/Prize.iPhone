@@ -56,7 +56,6 @@
       <a href="#demo" class="btn btn-primary">Пройти демо-тренажёр</a>
       <a href="#signs" class="btn btn-ghost">Признаки фишинга</a>
     </div>
-    <p class="hero-note"><strong>Полностью безопасно:</strong> форма ничего никуда не отправляет и не сохраняет.</p>
   </div>
 </section>
 
@@ -73,7 +72,7 @@
         <div class="phone-screen" id="phoneScreen">
 
           <div class="demo-card step-select demo-step active" id="stepSelect">
-            <h3>Вам начислен приз!</h3>
+            <h3>Вы являетесь победителем розыгрыша!</h3>
             <p class="time-note">⏱ Это займёт у вас всего 1 минуту</p>
             <button type="button" class="btn btn-primary" id="revealPrize">Получить приз</button>
           </div>
@@ -81,19 +80,16 @@
           <div class="demo-card step-1 demo-step" id="step1">
             <h3>Поздравляем!<br>Вы выиграли <span class="prize-slot" data-prize-slot>iPhone 18 Pro Max</span>!</h3>
             <div class="prize-visual" id="prizeVisual"></div>
-            <button class="btn btn-primary" id="toStep2">Получить приз</button>
+            <button class="btn btn-primary" id="toStep2">Перейти дальше</button>
           </div>
 
           <div class="demo-card step-2 demo-step" id="step2">
             <h3>Поздравляем!<br>Вы выиграли <span class="prize-slot" data-prize-slot>iPhone 18 Pro Max</span>!</h3>
+            <p class="cost-note">Стоимость отправки приза составляет 150 ₸. Чтобы оформить отправку, заполните данные ниже:</p>
             <form id="prizeForm" autocomplete="off">
               <div class="field">
                 <label for="fio">ФИО</label>
                 <input type="text" id="fio" name="fio" placeholder="Иванов Иван Иванович" autocomplete="off" required>
-              </div>
-              <div class="field">
-                <label for="age">Возраст</label>
-                <input type="number" id="age" name="age" min="1" max="120" placeholder="Например, 29" autocomplete="off" required>
               </div>
               <div class="field">
                 <label for="phone">Номер телефона</label>
@@ -113,16 +109,18 @@
               <div class="eyebrow-sm">Профилактика интернет-мошенничества</div>
               <h4>Агентство по финансовому мониторингу предупреждает о мошенничестве!</h4>
               <p>Мошенники могут обещать дорогие подарки, чтобы получить ваши личные и банковские данные.</p>
+              <p class="victim-line"><strong>Вы чуть не стали жертвой мошенников.</strong></p>
+              <p class="afm-urges">Агентство по финансовому мониторингу призывает:</p>
               <ul>
-                <li>Не доверяйте неожиданным выигрышам.</li>
-                <li>Не вводите реквизиты карты на подозрительных сайтах.</li>
-                <li>Никому не сообщайте PIN, CVV и коды из SMS.</li>
+                <li>Не переходить по сомнительным ссылкам из SMS.</li>
+                <li>Не вводить личные и банковские данные на непроверенных сайтах.</li>
+                <li>Проверять информацию только через официальные каналы.</li>
+                <li>Помнить: сотрудники банков и операторов никогда не запрашивают конфиденциальные данные по SMS.</li>
               </ul>
               <div class="official-cite">
                 <img src="assets/afm-logo.png" alt="Эмблема АФМ РК">
                 <div class="official"><strong>Официальная информация и рекомендации:</strong>Агентство по финансовому мониторингу Республики Казахстан</div>
               </div>
-              <p class="victim-line"><strong>Вы стали жертвой мошенников.</strong></p>
               <button class="btn btn-primary" id="closeWarning">Понятно</button>
             </div>
           </div>
