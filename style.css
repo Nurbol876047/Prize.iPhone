@@ -391,7 +391,7 @@ nav.main-nav a:hover { color: var(--ink); }
   opacity: 1;
 }
 
-.shield-icon { width: 84px; height: 84px; margin: 0 auto 12px; display: block; object-fit: contain; }
+.shield-icon { width: 120px; height: 120px; margin: 0 auto 12px; display: block; object-fit: contain; }
 
 .warning-card h4 {
   color: var(--red);
@@ -427,8 +427,8 @@ nav.main-nav a:hover { color: var(--ink); }
   text-align: left;
 }
 .official-cite img {
-  width: 34px;
-  height: 34px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   flex: none;
   object-fit: cover;
@@ -741,7 +741,8 @@ body { background: #eef0f6; }
 @media (max-width: 760px) {
   .warning-overlay { padding: 12px; }
   .warning-card { padding: 16px 16px; max-width: 360px; }
-  .shield-icon { width: 72px; height: 72px; margin-bottom: 8px; }
+  .shield-icon { width: 96px; height: 96px; margin-bottom: 8px; }
+  .official-cite img { width: 52px; height: 52px; }
   .warning-card h4 { font-size: 17px; margin-bottom: 8px; }
   .warning-card p { font-size: 13px; margin-bottom: 8px; }
   .warning-card .victim-line { font-size: 14px; margin-bottom: 6px; }
