@@ -17,10 +17,9 @@
   var prizeSlots = document.querySelectorAll("[data-prize-slot]");
   var revealPrize = document.getElementById("revealPrize");
 
-  // Two different "win" scenarios so the demo doesn't feel repetitive.
+  // Prize shown in the demo.
   // Nothing here is sent anywhere or stored; it only drives the on-screen text.
   var PRIZES = {
-    dyson: { name: "Dyson", emoji: "🌀", visualClass: "prize-visual--dyson" },
     iphone: { name: "iPhone 18 Pro Max", emoji: "📱", visualClass: "prize-visual--iphone" }
   };
   var PRIZE_KEYS = Object.keys(PRIZES);
