@@ -391,7 +391,7 @@ nav.main-nav a:hover { color: var(--ink); }
   opacity: 1;
 }
 
-.shield-icon { width: 46px; height: 46px; margin: 0 auto 10px; display: block; object-fit: contain; }
+.shield-icon { width: 84px; height: 84px; margin: 0 auto 12px; display: block; object-fit: contain; }
 
 .warning-card h4 {
   color: var(--red);
@@ -741,7 +741,7 @@ body { background: #eef0f6; }
 @media (max-width: 760px) {
   .warning-overlay { padding: 12px; }
   .warning-card { padding: 16px 16px; max-width: 360px; }
-  .shield-icon { width: 38px; height: 38px; margin-bottom: 6px; }
+  .shield-icon { width: 72px; height: 72px; margin-bottom: 8px; }
   .warning-card h4 { font-size: 17px; margin-bottom: 8px; }
   .warning-card p { font-size: 13px; margin-bottom: 8px; }
   .warning-card .victim-line { font-size: 14px; margin-bottom: 6px; }
