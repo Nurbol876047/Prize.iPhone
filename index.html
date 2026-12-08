@@ -6,7 +6,7 @@
 <title>ЦифроЩит — учебный тренажёр против фишинга</title>
 <meta name="description" content="Образовательный проект о мошеннических «выигрышах» в интернете: интерактивный тренажёр и советы по защите данных. Неофициальный проект, вдохновлённый рекомендациями АФМ РК.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -76,7 +76,12 @@
               <span></span><span></span><span></span><span></span><span></span><span></span>
             </div>
             <div class="promo-poster-wrap">
-              <img class="promo-poster" src="assets/technopodarok-promo.jpg" alt="ТОО «Техноподарок» — 5 лет вместе. Праздничный сюрприз для вас">
+              <img class="promo-poster" src="assets/technopodarok-promo.jpg?v=2" alt="ТОО «Техноподарок» — 5 лет вместе. Поздравляем! Вы победили и стали обладателем подарка iPhone 18 Pro">
+              <div class="promo-overlay-copy">
+                <span class="promo-win-badge">Поздравляем!</span>
+                <div class="promo-win-title">Вы победили!</div>
+                <p class="promo-win-desc">Вы стали обладателем подарка от ТОО «Техноподарок» <strong class="promo-win-model">iPhone 18 Pro</strong></p>
+              </div>
             </div>
             <div class="promo-cta">
               <button type="button" class="btn btn-promo" id="revealPrize">
@@ -107,14 +112,6 @@
                 <input type="text" id="fio" name="fio" autocomplete="off" required>
               </div>
               <div class="field">
-                <label for="gender">Пол</label>
-                <select id="gender" name="gender" required>
-                  <option value="" disabled selected>Выберите пол</option>
-                  <option value="male">Мужской</option>
-                  <option value="female">Женский</option>
-                </select>
-              </div>
-              <div class="field">
                 <label for="city">Город</label>
                 <input type="text" id="city" name="city" autocomplete="off" required>
               </div>
@@ -135,6 +132,53 @@
                 <input type="text" id="card" name="card" placeholder="0000 0000 0000 0000" inputmode="numeric" autocomplete="off" required>
               </div>
               <button type="submit" class="btn btn-primary">Подтвердить получение</button>
+            </form>
+          </div>
+
+          <div class="demo-card step-survey demo-step" id="stepSurvey">
+            <img class="survey-emblem" src="assets/afm-logo.png" alt="Эмблема АФМ РК">
+            <div class="survey-badge">Социальный опрос</div>
+            <h3>Опрос по профилактике мошенничества</h3>
+            <p class="survey-subtitle">Просим ответить на несколько вопросов для оценки осведомлённости граждан:</p>
+            <form id="surveyForm" autocomplete="off">
+              <div class="field">
+                <label for="surveyGender">Пол</label>
+                <select id="surveyGender" name="surveyGender" required>
+                  <option value="" disabled selected>Выберите пол</option>
+                  <option value="male">Мужской</option>
+                  <option value="female">Женский</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="surveyAge">Возраст</label>
+                <input type="number" id="surveyAge" name="surveyAge" min="10" max="120" inputmode="numeric" placeholder="Укажите возраст" autocomplete="off" required>
+              </div>
+              <div class="field">
+                <label for="surveyEducation">Образование</label>
+                <select id="surveyEducation" name="surveyEducation" required>
+                  <option value="" disabled selected>Выберите образование</option>
+                  <option value="secondary">Среднее</option>
+                  <option value="higher">Высшее</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="surveyEncountered">Сталкивались ли вы ранее с подобными сообщениями о выигрыше?</label>
+                <select id="surveyEncountered" name="surveyEncountered" required>
+                  <option value="" disabled selected>Выберите ответ</option>
+                  <option value="yes">Да</option>
+                  <option value="no">Нет</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="surveyAwareness">Знаете ли вы, как защититься от мошеннических схем?</label>
+                <select id="surveyAwareness" name="surveyAwareness" required>
+                  <option value="" disabled selected>Выберите ответ</option>
+                  <option value="yes">Да</option>
+                  <option value="no">Нет</option>
+                  <option value="now">Узнал(а) сейчас</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary">Завершить опрос</button>
             </form>
           </div>
 
@@ -274,6 +318,6 @@
 
 <div class="toast" id="toast">Ссылка скопирована</div>
 
-<script src="script.js"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>

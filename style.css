@@ -458,11 +458,13 @@ nav.main-nav a:hover { color: var(--ink); }
   margin-bottom: 16px;
 }
 
-.warning-card .victim-line {
-  font-size: 15px;
-  font-weight: 700;
+.warning-card .victim-line,
+.warning-card .victim-line strong {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
   color: var(--red);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .warning-card .afm-urges {
@@ -758,6 +760,7 @@ body.promo-active .phone-screen {
 
 .promo-poster-wrap {
   position: relative;
+  container-type: inline-size;
   z-index: 2;
   width: min(100%, 420px, 60dvh);
   margin: 0 auto;
@@ -774,6 +777,72 @@ body.promo-active .phone-screen {
   width: 100%;
   height: auto;
   border-radius: 20px;
+}
+
+.promo-overlay-copy {
+  position: absolute;
+  left: 5.5%;
+  top: 61.5%;
+  bottom: 7.5%;
+  width: 53.5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0;
+  background: none;
+  border: none;
+  box-shadow: none;
+  text-align: left;
+}
+
+.promo-win-badge {
+  display: inline-block;
+  font-size: 9px;
+  font-size: 2.3cqw;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #081845;
+  background: linear-gradient(180deg, #fff0a6 0%, #f5c33b 100%);
+  padding: 3px 8px;
+  padding: 0.7cqw 2cqw;
+  border-radius: 999px;
+  margin-bottom: 5px;
+  margin-bottom: 1.4cqw;
+  box-shadow: 0 2px 10px rgba(245, 195, 59, 0.4);
+}
+
+.promo-win-title {
+  font-size: 16px;
+  font-size: 4.7cqw;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #ffffff;
+  margin: 0 0 4px;
+  margin: 0 0 1cqw;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8);
+}
+
+.promo-win-desc {
+  font-size: 10.5px;
+  font-size: 2.95cqw;
+  font-weight: 500;
+  line-height: 1.28;
+  color: rgba(235, 242, 255, 0.96);
+  margin: 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
+.promo-win-model {
+  display: block;
+  margin-top: 3px;
+  margin-top: 0.8cqw;
+  font-size: 14px;
+  font-size: 4.2cqw;
+  font-weight: 800;
+  color: #ffd966;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.8), 0 0 14px rgba(245, 195, 59, 0.4);
 }
 
 .promo-cta {
@@ -854,6 +923,46 @@ body.promo-active .phone-screen {
 .demo-card.step-thanks {
   text-align: center;
   align-items: center;
+}
+
+.demo-card.step-survey {
+  text-align: center;
+}
+
+.survey-emblem {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 10px;
+  display: block;
+  object-fit: contain;
+}
+
+.survey-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  padding: 5px 12px;
+  margin: 0 auto 12px;
+}
+
+.demo-card.step-survey h3 {
+  font-size: 20px;
+  color: var(--navy-dark);
+  margin: 0 0 8px;
+}
+
+.survey-subtitle {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--muted);
+  margin: 0 0 16px;
 }
 
 .thanks-emblem {
@@ -946,7 +1055,8 @@ body.promo-active .phone-screen {
   .official-cite img { width: 52px; height: 52px; }
   .warning-card h4 { font-size: 17px; margin-bottom: 8px; }
   .warning-card p { font-size: 13px; margin-bottom: 8px; }
-  .warning-card .victim-line { font-size: 14px; margin-bottom: 6px; }
+  .warning-card .victim-line,
+  .warning-card .victim-line strong { font-size: 17px; margin-bottom: 10px; }
   .warning-card .afm-urges { margin-bottom: 12px; }
   .warning-card ul { font-size: 12.5px; margin-bottom: 10px; }
   .warning-card ul li { margin-bottom: 4px; }

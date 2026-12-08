@@ -5,10 +5,12 @@
   var stepSelect = document.getElementById("stepSelect");
   var step1 = document.getElementById("step1");
   var step2 = document.getElementById("step2");
+  var stepSurvey = document.getElementById("stepSurvey");
   var stepThanks = document.getElementById("stepThanks");
   var overlay = document.getElementById("warningOverlay");
   var toStep2 = document.getElementById("toStep2");
   var prizeForm = document.getElementById("prizeForm");
+  var surveyForm = document.getElementById("surveyForm");
   var closeWarning = document.getElementById("closeWarning");
   var restartDemo = document.getElementById("restartDemo");
   var navToggle = document.getElementById("navToggle");
@@ -39,7 +41,7 @@
   }
 
   function showStep(step) {
-    [stepSelect, step1, step2, stepThanks].forEach(function (el) { el.classList.remove("active"); });
+    [stepSelect, step1, step2, stepSurvey, stepThanks].forEach(function (el) { el.classList.remove("active"); });
     step.classList.add("active");
     document.body.classList.toggle("promo-active", step === stepSelect);
   }
@@ -67,6 +69,12 @@
     overlay.classList.remove("show");
     screen.classList.remove("dimmed");
     prizeForm.reset();
+    showStep(stepSurvey);
+  });
+
+  surveyForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    surveyForm.reset();
     showStep(stepThanks);
   });
 
