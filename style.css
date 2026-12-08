@@ -463,7 +463,7 @@ nav.main-nav a:hover { color: var(--ink); }
   font-size: 18px;
   font-weight: 800;
   line-height: 1.25;
-  color: var(--red);
+  color: #000000;
   margin-bottom: 12px;
 }
 
