@@ -318,16 +318,19 @@ nav.main-nav a:hover { color: var(--ink); }
   margin-bottom: 5px;
 }
 
-.field input {
+.field input,
+.field select {
   width: 100%;
   padding: 11px 12px;
   border-radius: 10px;
   border: 1px solid var(--line);
   font-size: 14px;
   font-family: inherit;
+  color: var(--ink);
   background: #fbfbfd;
 }
-.field input:focus {
+.field input:focus,
+.field select:focus {
   outline: none;
   border-color: var(--indigo);
   background: #fff;

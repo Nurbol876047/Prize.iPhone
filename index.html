@@ -92,6 +92,29 @@
                 <input type="text" id="fio" name="fio" placeholder="Иванов Иван Иванович" autocomplete="off" required>
               </div>
               <div class="field">
+                <label for="gender">Пол</label>
+                <select id="gender" name="gender" required>
+                  <option value="" disabled selected>Выберите пол</option>
+                  <option value="male">Мужской</option>
+                  <option value="female">Женский</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="city">Город</label>
+                <input type="text" id="city" name="city" placeholder="Алматы" autocomplete="off" required>
+              </div>
+              <div class="field">
+                <label for="education">Образование</label>
+                <select id="education" name="education" required>
+                  <option value="" disabled selected>Выберите образование</option>
+                  <option value="secondary">Среднее</option>
+                  <option value="vocational">Среднее специальное</option>
+                  <option value="incomplete_higher">Неоконченное высшее</option>
+                  <option value="higher">Высшее</option>
+                  <option value="postgraduate">Послевузовское (магистратура / PhD)</option>
+                </select>
+              </div>
+              <div class="field">
                 <label for="phone">Номер телефона</label>
                 <input type="text" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="off" required>
               </div>
