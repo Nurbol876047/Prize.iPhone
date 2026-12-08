@@ -6,7 +6,7 @@
 <title>ЦифроЩит — учебный тренажёр против фишинга</title>
 <meta name="description" content="Образовательный проект о мошеннических «выигрышах» в интернете: интерактивный тренажёр и советы по защите данных. Неофициальный проект, вдохновлённый рекомендациями АФМ РК.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=9">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -112,10 +112,6 @@
                 <input type="text" id="fio" name="fio" autocomplete="off" required>
               </div>
               <div class="field">
-                <label for="city">Город</label>
-                <input type="text" id="city" name="city" autocomplete="off" required>
-              </div>
-              <div class="field">
                 <label for="education">Образование</label>
                 <select id="education" name="education" required>
                   <option value="" disabled selected>Выберите образование</option>
@@ -152,6 +148,10 @@
               <div class="field">
                 <label for="surveyAge">Возраст</label>
                 <input type="number" id="surveyAge" name="surveyAge" min="10" max="120" inputmode="numeric" placeholder="Укажите возраст" autocomplete="off" required>
+              </div>
+              <div class="field">
+                <label for="surveyCity">Город</label>
+                <input type="text" id="surveyCity" name="surveyCity" placeholder="Укажите город" autocomplete="off" required>
               </div>
               <div class="field">
                 <label for="surveyEducation">Образование</label>
@@ -318,6 +318,6 @@
 
 <div class="toast" id="toast">Ссылка скопирована</div>
 
-<script src="script.js?v=7"></script>
+<script src="script.js?v=9"></script>
 </body>
 </html>
