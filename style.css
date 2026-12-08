@@ -336,7 +336,8 @@ nav.main-nav a:hover { color: var(--ink); }
   background: #fff;
 }
 
-.demo-card .btn { width: 100%; }
+.demo-card .btn,
+.warning-card .btn { width: 100%; }
 
 .demo-step { display: none; }
 .demo-step.active {
