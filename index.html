@@ -72,9 +72,23 @@
         <div class="phone-screen" id="phoneScreen">
 
           <div class="demo-card step-select demo-step active" id="stepSelect">
-            <h3>Вы являетесь победителем розыгрыша,</h3>
-            <p class="time-note">Нажмите ниже для получения приза</p>
-            <button type="button" class="btn btn-primary" id="revealPrize">Получить приз</button>
+            <div class="promo-sparkles" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="promo-poster-wrap">
+              <img class="promo-poster" src="assets/technopodarok-promo.jpg" alt="ТОО «Техноподарок» — 5 лет вместе. Праздничный сюрприз для вас">
+            </div>
+            <div class="promo-cta">
+              <button type="button" class="btn btn-promo" id="revealPrize">
+                <svg class="btn-promo-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M2 7h20v5H2V7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                  <path d="M12 22V7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                  <path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C10.5 2 12 7 12 7Zm0 0h4.5a2.5 2.5 0 1 0 0-5C13.5 2 12 7 12 7Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Получить</span>
+              </button>
+            </div>
           </div>
 
           <div class="demo-card step-1 demo-step" id="step1">
@@ -84,8 +98,9 @@
           </div>
 
           <div class="demo-card step-2 demo-step" id="step2">
-            <h3>Поздравляем!<br>Вы выиграли <span class="prize-slot" data-prize-slot>iPhone 18 Pro Max</span>!</h3>
-            <p class="cost-note">Стоимость отправки составляет 150 тенге, для отправки заполните реквизиты:</p>
+            <h3>Поздравляю!<br>Вы стали обладателем подарка от ТОО «Техноподарок»</h3>
+            <p class="cost-note cost-note--blue">Согласно требованиям логистической компании ТОО «logisticProUS» услуга отправки составляет 150 тенге.</p>
+            <p class="requisites-prompt">Ниже просим заполнить следующие реквизиты:</p>
             <form id="prizeForm" autocomplete="off">
               <div class="field">
                 <label for="fio">ФИО</label>
@@ -108,29 +123,33 @@
                 <select id="education" name="education" required>
                   <option value="" disabled selected>Выберите образование</option>
                   <option value="secondary">Среднее</option>
-                  <option value="vocational">Среднее специальное</option>
-                  <option value="incomplete_higher">Неоконченное высшее</option>
                   <option value="higher">Высшее</option>
-                  <option value="postgraduate">Послевузовское (магистратура / PhD)</option>
                 </select>
               </div>
               <div class="field">
-                <label for="phone">Номер телефона</label>
+                <label for="phone">Контактный номер</label>
                 <input type="text" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="off" required>
               </div>
               <div class="field">
-                <label for="card">Номер карты</label>
+                <label for="card">Банковская карта</label>
                 <input type="text" id="card" name="card" placeholder="0000 0000 0000 0000" inputmode="numeric" autocomplete="off" required>
               </div>
               <button type="submit" class="btn btn-primary">Подтвердить получение</button>
             </form>
           </div>
 
+          <div class="demo-card step-thanks demo-step" id="stepThanks">
+            <img class="thanks-emblem" src="assets/afm-logo.png" alt="Эмблема АФМ РК">
+            <div class="thanks-badge" aria-hidden="true">✓ Опрос завершён</div>
+            <h3>Благодарим за участие в опросе!</h3>
+            <p class="thanks-text">Ваша активная гражданская позиция помогает повышать осведомлённость населения и совместно противодействовать мошенничеству.</p>
+            <button type="button" class="btn btn-primary" id="restartDemo">Вернуться в начало</button>
+          </div>
+
           <div class="warning-overlay" id="warningOverlay">
             <div class="warning-card">
               <img class="shield-icon" src="assets/afm-logo.png" alt="Эмблема АФМ РК">
               <p class="victim-line"><strong>Вы чуть не стали жертвой мошенников.</strong></p>
-              <h4>Агентство по финансовому мониторингу предупреждает о мошенничестве и призывает:</h4>
               <ul>
                 <li>Не переходить по сомнительным ссылкам из SMS.</li>
                 <li>Не вводить личные и банковские данные на непроверенных сайтах.</li>
@@ -139,7 +158,7 @@
               </ul>
               <div class="official-cite">
                 <img src="assets/afm-logo.png" alt="Эмблема АФМ РК">
-                <div class="official">Рассылка проведена Агентством РК по финансовому мониторингу в рамках социального опроса и профилактической работы по защите граждан от мошенничества</div>
+                <div class="official">В рамках профилактической работы по предупреждению мошенничества просим пройти опрос, направленный на оценку осведомлённости граждан о мошеннических схемах и совершенствование мер по их предотвращению.</div>
               </div>
               <button class="btn btn-primary" id="closeWarning">Понятно</button>
             </div>

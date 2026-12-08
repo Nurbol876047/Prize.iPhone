@@ -5,10 +5,12 @@
   var stepSelect = document.getElementById("stepSelect");
   var step1 = document.getElementById("step1");
   var step2 = document.getElementById("step2");
+  var stepThanks = document.getElementById("stepThanks");
   var overlay = document.getElementById("warningOverlay");
   var toStep2 = document.getElementById("toStep2");
   var prizeForm = document.getElementById("prizeForm");
   var closeWarning = document.getElementById("closeWarning");
+  var restartDemo = document.getElementById("restartDemo");
   var navToggle = document.getElementById("navToggle");
   var mobileMenu = document.getElementById("mobileMenu");
   var shareBtn = document.getElementById("shareBtn");
@@ -37,13 +39,16 @@
   }
 
   function showStep(step) {
-    [stepSelect, step1, step2].forEach(function (el) { el.classList.remove("active"); });
+    [stepSelect, step1, step2, stepThanks].forEach(function (el) { el.classList.remove("active"); });
     step.classList.add("active");
+    document.body.classList.toggle("promo-active", step === stepSelect);
   }
+
+  document.body.classList.toggle("promo-active", stepSelect.classList.contains("active"));
 
   revealPrize.addEventListener("click", function () {
     applyRandomPrize();
-    showStep(step1);
+    showStep(step2);
   });
 
   toStep2.addEventListener("click", function () {
@@ -62,6 +67,10 @@
     overlay.classList.remove("show");
     screen.classList.remove("dimmed");
     prizeForm.reset();
+    showStep(stepThanks);
+  });
+
+  restartDemo.addEventListener("click", function () {
     showStep(stepSelect);
   });
 
