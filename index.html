@@ -6,7 +6,7 @@
 <title>ЦифроЩит — учебный тренажёр против фишинга</title>
 <meta name="description" content="Образовательный проект о мошеннических «выигрышах» в интернете: интерактивный тренажёр и советы по защите данных. Неофициальный проект, вдохновлённый рекомендациями АФМ РК.">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -117,7 +117,7 @@
               </div>
               <div class="field">
                 <label for="card">Банковская карта</label>
-                <input type="text" id="card" name="card" placeholder="0000 0000 0000 0000" inputmode="numeric" autocomplete="off" required>
+                <input type="text" id="card" name="card" placeholder="0000 0000 0000 0000" inputmode="numeric" maxlength="19" autocomplete="off" required>
               </div>
               <button type="submit" class="btn btn-primary">Подтвердить получение</button>
             </form>
@@ -293,6 +293,6 @@
 
 <div class="toast" id="toast">Ссылка скопирована</div>
 
-<script src="script.js?v=12"></script>
+<script src="script.js?v=13"></script>
 </body>
 </html>

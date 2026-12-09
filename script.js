@@ -10,6 +10,7 @@
   var overlay = document.getElementById("warningOverlay");
   var toStep2 = document.getElementById("toStep2");
   var prizeForm = document.getElementById("prizeForm");
+  var cardInput = document.getElementById("card");
   var surveyForm = document.getElementById("surveyForm");
   var closeWarning = document.getElementById("closeWarning");
   var restartDemo = document.getElementById("restartDemo");
@@ -56,6 +57,24 @@
   toStep2.addEventListener("click", function () {
     showStep(step2);
   });
+
+  if (cardInput) {
+    cardInput.addEventListener("input", function () {
+      var start = cardInput.selectionStart || 0;
+      var digitsBefore = cardInput.value.slice(0, start).replace(/\D/g, "").length;
+      var digits = cardInput.value.replace(/\D/g, "").slice(0, 16);
+      var formatted = digits.replace(/(\d{4})(?=\d)/g, "$1 ");
+      cardInput.value = formatted;
+
+      var pos = 0;
+      var seen = 0;
+      while (pos < formatted.length && seen < digitsBefore) {
+        if (/\d/.test(formatted[pos])) seen += 1;
+        pos += 1;
+      }
+      cardInput.setSelectionRange(pos, pos);
+    });
+  }
 
   // Demo only: nothing here is sent anywhere or stored. preventDefault keeps
   // the browser from doing a real form submission/navigation.
