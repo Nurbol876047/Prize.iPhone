@@ -491,6 +491,7 @@ nav.main-nav a:hover { color: var(--ink); }
   font-weight: 700;
   background: #eff6ff;
   border-color: #bfdbfe;
+  margin: 14px 0 0;
 }
 
 .requisites-prompt {
